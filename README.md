@@ -1,5 +1,5 @@
 <h1 align='center'>
-  Hi there 👋 I'm Ricky Setiawan 👨‍💻
+  Hi there 👋 I'm Ricky Setiawan 
 </h1>
 
 <img src='/images/Banner - Web Dev Ricky.png'/>
